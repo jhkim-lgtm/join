@@ -20,8 +20,6 @@
 html.film-open{overflow:hidden}
 @media(pointer:coarse){.project-film .film-controls button{width:40px;height:40px}.project-film .film-seek{height:40px}}
 .film-excerpt{display:block;margin:0 0 .4em;color:#adb8c2;font-size:11px;font-weight:500}
-#work #work-production .work-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
-@media(max-width:639px){#work #work-production .work-grid{grid-template-columns:1fr}}
 .project-film .film-controls [hidden]{display:none}
 .project-film .film-screen:has(iframe){min-height:200px}
 @media(max-width:45rem){.project-film .film-time{font-size:11px}}
